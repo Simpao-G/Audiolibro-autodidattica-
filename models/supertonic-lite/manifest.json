@@ -1,0 +1,5 @@
+{
+  "onnx/duration_predictor.onnx": 2879395,
+  "onnx/text_encoder.onnx": 16195891,
+  "onnx/vector_estimator.onnx": 65360966
+}
